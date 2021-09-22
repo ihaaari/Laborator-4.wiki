@@ -24,4 +24,5 @@
 
 **Limbajul pe care e scris**
   C++, Java, C#
+
 **Frameworks si Biblioteci**: React, Jest, Nightwatchjs, etc. 
