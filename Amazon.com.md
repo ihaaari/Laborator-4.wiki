@@ -1,6 +1,8 @@
 Echipa
   Dezvoltatori: Jeff Bezos( primul ), echipa enorma de dezvoltatori 
+
   Testeri: interni - AWS Device Farm
+
   Team Lead: e Area Menager-ul local
 
 Imaginea arhitecturala
