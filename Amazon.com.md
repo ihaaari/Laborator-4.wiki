@@ -11,8 +11,13 @@ Imaginea arhitecturala
 
 Milestones
   15 mai 1997 - Amazon devine public
+
   11 iunie 1998 - Amazon se ectinde in muzica
+
   28 sept 1999 - Amazon obșine patent-ul "1 click" si lanseaza 3-rd party marketplace
+
   7 nov. 2002 - Amazon incepe a vinde îmbrăcăminte
+
   2 feb 2005 - Amazon lansează serviciul "Prime"
+
   25 aug. 2015 - Amazon obține Twitch
