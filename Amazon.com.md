@@ -23,6 +23,6 @@
   25 aug. 2015 - Amazon obține Twitch
 
 **Limbajul pe care e scris**
-  C++, Java, C#
+  C++, Java, C#, Python, Swift
 
 **Frameworks si Biblioteci**: React, Jest, Nightwatchjs, etc. 
